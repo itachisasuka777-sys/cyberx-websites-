@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <title>CyberX | Learn. Test. Protect.</title>
+  <style>
+    :root {
+      --bg: #06111f; --panel: #0b1d33; --panel2: #102945;
+      --blue: #36a8ff; --cyan: #55e6ff; --text: #eaf5ff;
+      --muted: #9bb3ca; --line: rgba(91,180,255,.2);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: system-ui, Arial, sans-serif; color: var(--text);
+      background: radial-gradient(circle at 80% 0%, #123b66 0, transparent 34%),
+                  linear-gradient(160deg, #06111f, #071a30 60%, #06111f);
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, 92%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 5; backdrop-filter: blur(14px);
+      background: rgba(5,16,30,.88); border-bottom: 1px solid var(--line);
+    }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:15px 0; }
+    .brand { font-weight:900; letter-spacing:2px; font-size:1.25rem; }
+    .brand span { color:var(--cyan); }
+    .links { display:flex; gap:18px; flex-wrap:wrap; color:var(--muted); font-size:.9rem; }
+    .links a:hover { color:var(--cyan); }
+    .hero { padding:76px 0 52px; text-align:center; }
+    .tag { color:var(--cyan); text-transform:uppercase; letter-spacing:3px; font-size:.75rem; font-weight:700; }
+    h1 { font-size:clamp(2.5rem, 8vw, 5rem); line-height:1.02; margin:16px 0; }
+    h1 em { color:var(--cyan); font-style:normal; text-shadow:0 0 30px #168bd966; }
+    .intro { color:var(--muted); max-width:650px; margin:0 auto 26px; line-height:1.7; }
+    .button {
+      display:inline-block; border:0; border-radius:10px; padding:12px 18px;
+      background:linear-gradient(100deg,#1686e8,#36c8f4); color:#041323;
+      font-weight:800; cursor:pointer;
+    }
+    .button.secondary { background:transparent; color:var(--cyan); border:1px solid var(--blue); margin-left:8px; }
+    section { padding:38px 0; }
+    .section-title { font-size:1.8rem; margin:0 0 8px; }
+    .sub { color:var(--muted); margin:0 0 22px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card {
+      background:linear-gradient(145deg,rgba(16,41,69,.95),rgba(8,26,46,.96));
+      border:1px solid var(--line); border-radius:16px; padding:20px;
+      box-shadow:0 12px 35px #0003;
+    }
+    .icon { font-size:1.7rem; }
+    .card h3 { margin:10px 0 7px; }
+    .card p { color:var(--muted); line-height:1.55; font-size:.93rem; }
+    .tool { margin-top:12px; }
+    input {
+      width:100%; padding:12px; border-radius:9px; border:1px solid #285477;
+      background:#061426; color:var(--text); font:inherit; outline:none;
+    }
+    input:focus { border-color:var(--cyan); }
+    .result { min-height:24px; color:var(--cyan); margin-top:10px; font-size:.9rem; }
+    .notice {
+      border-left:3px solid var(--cyan); background:#0b2540; padding:13px 15px;
+      color:#c8e5fb; border-radius:0 9px 9px 0; line-height:1.5; font-size:.9rem;
+    }
+    footer { border-top:1px solid var(--line); color:var(--muted); padding:25px 0; text-align:center; font-size:.85rem; }
+    @media(max-width:600px) { .links { gap:10px; font-size:.8rem; } .hero { padding-top:55px; } .button.secondary { margin:10px 0 0; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">CYBER<span>X</span></a>
+      <div class="links">
+        <a href="#learn">Learn</a><a href="#tools">Tools</a><a href="#safety">Safety</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+  <div class="wrap">
+    <section class="hero">
+      <div class="tag">Cybersecurity learning lab</div>
+      <h1>Learn. Test.<br><em>Protect.</em></h1>
+      <p class="intro">Explore cybersecurity fundamentals, practise safe security habits, and learn how to protect accounts and devices. Start with knowledge. Build skills responsibly.</p>
+      <a class="button" href="#learn">Explore tutorials</a>
+      <a class="button secondary" href="#tools">Try safe tools</a>
+    </section>
+
+    <section id="learn">
+      <h2 class="section-title">Learning paths</h2>
+      <p class="sub">Beginner-friendly topics for ethical cybersecurity.</p>
+      <div class="grid">
+        <article class="card"><div class="icon">🛡️</div><h3>Cybersecurity basics</h3><p>Learn threats, updates, backups, multi-factor authentication, and safe browsing.</p></article>
+        <article class="card"><div class="icon">🌐</div><h3>How the web works</h3><p>Understand browsers, websites, DNS, HTTPS, cookies, and what happens when a page loads.</p></article>
+        <article class="card"><div class="icon">🔐</div><h3>Account protection</h3><p>Learn passphrases, password managers, recovery options, and how to spot phishing.</p></article>
+        <article class="card"><div class="icon">🧪</div><h3>Ethical testing</h3><p>Practise only in your own lab or on systems where you have clear permission.</p></article>
+      </div>
+    </section>
+
+    <section id="tools">
+      <h2 class="section-title">Safe security tools</h2>
+      <p class="sub">These tools run in this page. Your input is not sent to a server.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">🔑</div><h3>Password strength guide</h3>
+          <p>Check a password locally for length and variety. Do not enter a password you actually use.</p>
+          <div class="tool"><input id="pw" type="password" autocomplete="off" placeholder="Try a made-up password" aria-label="Sample password"></div>
+          <div class="result" id="pwResult" aria-live="polite">Your result will appear here.</div>
+        </article>
+        <article class="card">
+          <div class="icon">🧭</div><h3>Link safety checklist</h3>
+          <p>Before opening a link, check the real domain, spelling, HTTPS, unexpected urgency, and requests for passwords or codes.</p>
+          <ul style="color:#b8d0e5;line-height:1.7;padding-left:19px">
+            <li>Does the domain match the real organisation?</li>
+            <li>Were you expecting this message?</li>
+            <li>Is it asking for a password or OTP?</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon">📋</div><h3>Security checklist</h3>
+          <p>Tick off these good security habits on your device.</p>
+          <label><input type="checkbox" style="width:auto"> Screen lock enabled</label><br><br>
+          <label><input type="checkbox" style="width:auto"> Software updated</label><br><br>
+          <label><input type="checkbox" style="width:auto"> Two-step verification enabled</label>
+        </article>
+      </div>
+    </section>
+
+    <section id="safety">
+      <h2 class="section-title">Use your skills responsibly</h2>
+      <div class="notice">Only test devices, accounts, websites, and networks that you own or have explicit permission to assess. CyberX is a learning project. It does not collect Google passwords, OTPs, or other visitors' credentials.</div>
+      <div class="card" style="margin-top:16px">
+        <h3>Member sign-in</h3>
+        <p>Google sign-in will be connected in the next setup step using Firebase's official authentication flow. This starter page does not ask visitors for Google passwords.</p>
+        <button class="button" type="button" onclick="alert('Google sign-in is not connected yet. Set up Firebase Authentication before enabling this button.')">Google sign-in — setup next</button>
+      </div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">© 2026 CyberX · Learn cybersecurity. Protect people.</div></footer>
+
+<script>
+  const pw = document.getElementById('pw');
+  const result = document.getElementById('pwResult');
+  pw.addEventListener('input', () => {
+    const value = pw.value;
+    if (!value) { result.textContent = 'Your result will appear here.'; return; }
+    let score = 0;
+    if (value.length >= 12) score++;
+    if (/[a-z]/.test(value) && /[A-Z]/.test(value)) score++;
+    if (/\d/.test(value)) score++;
+    if (/[^A-Za-z0-9]/.test(value)) score++;
+    const labels = ['Try a longer sample with more variety.', 'Needs improvement — add length and variety.', 'Fair sample. A longer unique passphrase is better.', 'Good sample. Use a unique password for every account.', 'Strong sample. Keep real passwords private.'];
+    result.textContent = labels[score];
+  });
+</script>
+</body>
+</html>
